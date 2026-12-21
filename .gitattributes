@@ -1,0 +1,14 @@
+# Keep serialized assets and scripts identical on checkout.
+Assets/** -text
+ProjectSettings/** -text
+Packages/** -text
+/README.md text eol=lf
+Docs/** -text
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.tgz binary
+*.fbx binary
+*.otf binary
+*.wav binary
+*.png binary
+*.jpg binary

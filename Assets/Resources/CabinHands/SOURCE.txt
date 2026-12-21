@@ -1,0 +1,8 @@
+Unity XR Hands sample hand meshes
+Source package: com.unity.xr.hands@0b593c401a0c
+Original sample: Samples~/HandVisualizer/Models/LeftHand.fbx and RightHand.fbx
+Copyright: Unity Technologies
+License: Unity Package Distribution License; see Unity-XR-Hands-LICENSE.md
+These are Unity sample assets, not extracted Meta Horizon system models.
+Deployment: Assets/Resources/CabinHands/LeftHand.fbx and RightHand.fbx
+No third-party model downloads were used.
