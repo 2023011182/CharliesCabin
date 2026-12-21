@@ -4,9 +4,19 @@
 
 **Unity 2021.3.45f2** · **Windows x64** · **OpenXR** · **Quest Link / Air Link**
 
+## 参与开发
+
+1. [Fork 到自己的 GitHub 账号](https://github.com/2023011182/CharliesCabin/fork)，克隆自己的 Fork 并新建任务分支。
+2. 用 Unity Hub 打开仓库根目录。在 Unity 里选择 **Tools → Charlie's Cabin → Open Workshop**，按 Play 进入工坊。
+3. 停止 Play 后用 **Tools → Charlie's Cabin → Run Offline Checks** 验证，推送到自己的分支，向 `2023011182/CharliesCabin:main` 提交 PR。
+
+[协作开发指南](CONTRIBUTING.md) 包含克隆命令、脚本分工、测试步骤和同步方法。下载 ZIP 后改过文件的同学也可以按指南把改动迁移到自己的分支。
+
+## 下载和试玩
+
 | 想做的事 | 从哪里开始 |
 | --- | --- |
-| 用 Unity 修改、调试 | 克隆本仓库，Unity Hub 选择包含 `Assets`、`Packages`、`ProjectSettings` 的目录。 |
+| 只下载最新工程 | [下载 main 分支源码](https://github.com/2023011182/CharliesCabin/archive/refs/heads/main.zip)，解压后用 Unity Hub 选择包含 `Assets`、`Packages`、`ProjectSettings` 的目录。 |
 | 下载完整交接包 | 到 [Releases](https://github.com/2023011182/CharliesCabin/releases/latest) 的 Assets 下载带 `PCVR-Unity` 的 ZIP，全部解压。里面的 `UnityProject` 就是工程。 |
 | 直接戴头显试玩 | 先启动 Link，再打开交接包里的 `PCVR/CharliesCabin.exe`。保留同目录的所有文件和文件夹。 |
 
